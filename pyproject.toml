@@ -1,6 +1,6 @@
 [project]
 name = "pipen-cli-ref"
-version = "1.0.2"
+dynamic = ["version"]
 description = "Make API reference documentation for pipen pipeline/processes"
 authors = [{name = "pwwang", email = "1188067+pwwang@users.noreply.github.com"}]
 license = {text = "MIT"}
@@ -10,6 +10,9 @@ dependencies = [
     "pipen-annotate>=1.0",
     "pipen>=1.1,<2",
 ]
+
+[tool.hatch.version]
+path = "pipen_cli_ref.py"
 
 [project.optional-dependencies]
 mkdocs = [
