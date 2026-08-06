@@ -541,3 +541,4 @@ class Immunarch(Proc):
 class Pipeline(Pipen):
     """An example pipeline to show how to use `pipen ref`"""
     starts = Immunarch
+    workdir = "/tmp/pipen-cli-ref/example"
