@@ -1,23 +1,28 @@
-[tool.poetry]
+[project]
 name = "pipen-cli-ref"
 version = "1.0.2"
 description = "Make API reference documentation for pipen pipeline/processes"
-authors = ["pwwang <1188067+pwwang@users.noreply.github.com>"]
-license = "MIT"
+authors = [{name = "pwwang", email = "1188067+pwwang@users.noreply.github.com"}]
+license = {text = "MIT"}
 readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pipen-annotate>=1.0",
+    "pipen>=1.1,<2",
+]
 
-[tool.poetry.dependencies]
-python = "^3.9"
-pipen-annotate = "^1.0"
-pipen = {version = "1.1.*", allow-prereleases = true}
+[project.optional-dependencies]
+mkdocs = [
+    "mkdocs>=1.6",
+    "mkdocs-rtd>=0.0.14",
+]
 
-[tool.poetry.group.mkdocs.dependencies]
-mkdocs = "^1.6"
-mkdocs-rtd = "^0.0.14"
-
-[tool.poetry.plugins.pipen_cli]
+[project.entry-points.pipen_cli]
 cli-ref = "pipen_cli_ref:PipenCliRefPlugin"
 
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+prerelease = "allow"

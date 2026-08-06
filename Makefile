@@ -1,5 +1,5 @@
 example:
-	poetry run pipen ref \
+	uv run pipen ref \
 		-p "example/pipeline.py:Pipeline" \
 		-d example/docs/ \
 		-i Input \
