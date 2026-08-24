@@ -1,5 +1,16 @@
-# pipen-cli-ref
-Make reference documentation for [pipen][1] pipeline/processes
+<div align="center">
+   <img src="./logo.png" width="240px" alt="pipen-cli-ref logo" />
+
+   <p style="font-weight:bold;">
+   Make reference documentation for
+   <a href="https://github.com/pwwang/pipen" target="_blank">pipen</a>
+   pipeline/processes
+   </p>
+
+</div>
+
+<hr />
+
 
 ## Installation
 
