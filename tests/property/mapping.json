@@ -1,0 +1,45 @@
+{
+ "repo": "pipen-cli-ref",
+ "tests": [
+  {
+   "nodeid": "tests/property/test_generate_doc.py::test_generate_doc_omits_empty_sections",
+   "invariant": "Generating docs for any Proc omits every section heading whose rendered body is empty (empty, whitespace-only, hidden-only, or auto-added sections) while preserving visible content and producing identical output on repeated runs.",
+   "primary_fix": "d458aa0cfb93ac9564a8e7a667a6f4e15a87bc34",
+   "fix_commits": [
+    "d458aa0cfb93ac9564a8e7a667a6f4e15a87bc34"
+   ],
+   "pre_fix_commit": "f7973f38cc5b033ec3bbcd8f11d9a7097a20bd4b",
+   "demonstrated": "confirmed: FAILED at pre-fix f7973f38cc"
+  },
+  {
+   "nodeid": "tests/property/test_generate_doc.py::test_generate_doc_options_preserve_emptiness_and_visibility",
+   "invariant": "Title replacement, hidden-section filtering, and show-hidden filtering never emit orphan section headings and section visibility is decided by the same filtering applied to section bodies, without mutating the option lists.",
+   "primary_fix": "d458aa0cfb93ac9564a8e7a667a6f4e15a87bc34",
+   "fix_commits": [
+    "d458aa0cfb93ac9564a8e7a667a6f4e15a87bc34"
+   ],
+   "pre_fix_commit": "f7973f38cc5b033ec3bbcd8f11d9a7097a20bd4b",
+   "demonstrated": "confirmed: FAILED at pre-fix f7973f38cc"
+  }
+ ],
+ "commits": [
+  {
+   "sha": "d458aa0cfb93ac9564a8e7a667a6f4e15a87bc34",
+   "date": "2023-10-21",
+   "subject": "\ud83d\udc1b Fix Hiding section title when section is empty",
+   "module": "pipen_cli_ref.py",
+   "kind": "code",
+   "test": "tests/property/test_generate_doc.py::test_generate_doc_omits_empty_sections",
+   "reason": null
+  },
+  {
+   "sha": "5e32c6f669dc298a20aa8060b00fe3e107ae1cb6",
+   "date": "2023-10-21",
+   "subject": "\ud83d\udc9a Fix CI",
+   "module": "-",
+   "kind": "noncode",
+   "test": null,
+   "reason": "CI workflow configuration only - no runtime change"
+  }
+ ]
+}
