@@ -1,0 +1,29 @@
+{
+ "repo": "pipen-cli-ref",
+ "suite": {
+  "rc": 0,
+  "wall_s": 0.59,
+  "tail": "..                                                                       [100%]\n============================= slowest 5 durations ==============================\n0.21s call     tests/property/test_generate_doc.py::test_generate_doc_omits_empty_sections\n0.06s call     tests/property/test_generate_doc.py::test_generate_doc_options_preserve_emptiness_and_visibility\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n2 passed in 0.41s",
+  "stderr": ""
+ },
+ "collect_missing": [],
+ "prefix_results": [
+  {
+   "nodeid": "tests/property/test_generate_doc.py::test_generate_doc_omits_empty_sections",
+   "pre_fix_commit": "f7973f38cc5b033ec3bbcd8f11d9a7097a20bd4b",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 0.7,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_generate_doc.py::test_generate_doc_omits_empty_sections\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.44s"
+  },
+  {
+   "nodeid": "tests/property/test_generate_doc.py::test_generate_doc_options_preserve_emptiness_and_visibility",
+   "pre_fix_commit": "f7973f38cc5b033ec3bbcd8f11d9a7097a20bd4b",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 5.4,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_generate_doc.py::test_generate_doc_options_preserve_emptiness_and_visibility\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 1.68s"
+  }
+ ],
+ "errors": []
+}
